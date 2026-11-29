@@ -1,8 +1,12 @@
 ---
 title: Mateo1. "Jesucristo, el Rey que cumple todas las promesas"
+slug: null
 date: 2026-09-04T10:00:00.000-04:00
 speaker: Pastor Rafael
 series: Mateo
+audioUrl: null
+videoUrl: null
+image: /uploads/bible.webp
 summary: "Mateo 1 presenta a Jesús como el cumplimiento de las promesas de Dios:
   comienza con su genealogía, mostrando que es el hijo de Davis e hijo de
   Abraham, y que en su historia Dios fue fiel a través de las generaciones.

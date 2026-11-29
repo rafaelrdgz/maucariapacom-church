@@ -3,6 +3,7 @@ title: Matthew 1. “Jesus Christ, the King Who Fulfills All Promises”
 date: 2026-09-04T10:00:00.000-04:00
 speaker: Pastor Rafael
 series: "Matthew "
+image: /uploads/bible.webp
 summary: "Matthew 1 presents Jesus as the fulfillment of God’s promises: it
   begins with his genealogy, showing that he is the son of David and the son of
   Abraham, and that throughout history God has been faithful across the
